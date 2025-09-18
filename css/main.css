@@ -1,0 +1,655 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "roboto" "Philosopher", sans-serif;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.header {
+    background-color: #ffffff;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    box-shadow: rgb(218, 218, 218);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.header-list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.header-link {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #150C01;
+    opacity: 0.6;
+}
+
+.header-link:hover {
+    opacity: 1;
+    transition: 0.3s;
+    color: #DC780B;
+}
+
+.header-btn {
+    padding: 10px 20px;
+    background: #DC780B;
+    border-radius: 8px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    border: none;
+}
+
+/* ------------------------------------------------------------------hero----------------------------------- */
+
+.hero {
+    margin-top: 120px;
+}
+
+.hero-box {
+    max-width: 500px;
+}
+
+.hero-title {
+    font-family: 'Philosopher', sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 120%;
+    letter-spacing: 0.02em;
+    color: #150C01;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.02em;
+    color: #150C01;
+    opacity: 0.6;
+    margin-bottom: 40px;
+}
+
+.hero-btn {
+    padding: 15px 30px;
+    background: #DC780B;
+    border-radius: 8px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+}
+
+.hero-btn:hover {
+    background: #fefdfc;
+    transition: 0.3s;
+    color: #DC780B;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ---------------------------------------------features---------------------------------- */
+
+
+.features-title1 {
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 20%;
+    text-align: center;
+    text-transform: uppercase;
+    color: #DC780B;
+
+}
+
+.features-title {
+    font-family: 'Philosopher', sans-serif;
+    font-weight: 700;
+    font-size: 31.25px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.features-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.features-h5 {
+    font-family: 'Philosopher', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 120%;
+    letter-spacing: 0.02em;
+    color: #150C01;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.features-text {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.02em;
+    color: #150C01;
+    opacity: 0.6;
+    text-align: center;
+}
+
+.features-item {
+    max-width: 300px;
+    margin: 0 15px;
+    text-align: center;
+}
+
+/* ------------------------------------------------------------About--------------------------------------- */
+
+.about-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 100px;
+    max-width: 1140px;
+}
+
+.about-box {
+    max-width: 500px;
+}
+
+.about-title {
+    font-family: 'Philosopher', sans-serif;
+    font-weight: 700;
+    font-size: 31.25px;
+    line-height: 120%;
+    letter-spacing: 0.02em;
+    color: #150C01;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.02em;
+    color: #150C01;
+    opacity: 0.6;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+.about-btn {
+    padding: 15px 30px;
+    background: #DC780B;
+    border-radius: 8px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+}
+
+.about-btn:hover {
+    background: #f6f4f3;
+    transition: 0.3s;
+    color: #DC780B;
+}
+
+.about-title1 {
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 20%;
+    text-transform: uppercase;
+    color: #DC780B;
+
+}
+
+/* --------------------------------------------------Menu--------------------------------------- */
+
+.menu-title1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 20%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #DC780B;
+    margin-top: 100px;
+
+}
+
+.menu-title {
+    font-family: 'Philosopher', sans-serif;
+    font-weight: 700;
+    font-size: 31.25px;
+    margin-top: 20px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-align: center;
+
+}
+
+.menu-text {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 20px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.menu-item {
+    width: 360px;
+    height: 460px;
+    background-color: white;
+}
+
+.menu-title2 {
+    font-family: 'Philosopher';
+    font-weight: 700;
+    font-size: 25px;
+    padding: 20px;
+    justify-content: space-between;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+
+.menu-1 {
+    margin-left: 120px;
+}
+
+.menu-text1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #150C01;
+    opacity: o.7;
+    margin-left: 20px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+
+.menu-btn {
+    padding: 10px 10px;
+    background: #DC780B;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    font-size: 600;
+    margin-left: 2opx;
+    margin-top: 20px;
+
+}
+
+.menu-btn:hover {
+    background: #f6f4f3;
+    transition: 0.3s;
+    color: #DC780B;
+}
+
+.fa-solid {
+    color: #DC780B;
+    margin-left: 10px;
+}
+
+.menu-list {
+
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 60px;
+}
+
+.menu {
+    box-shadow: rgb(122, 121, 121);
+}
+
+.menu-button {
+    padding: 15px 30px;
+    background: #DC780B;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 30px;
+    border: none;
+    color: #FFFFFF;
+    line-height: 100%;
+    letter-spacing: 0%;
+    border-radius: 5px;
+
+}
+
+.menu-button:hover {
+    background: #f6f4f3;
+    transition: 0.3s;
+    color: #DC780B;
+
+}
+
+/* --------------------------------------------------------------take------------------------------------- */
+
+.take-box {
+    max-width: 555px;
+}
+
+.take-container {
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+    background: #faf4ed;
+    width: 100%;
+    height: 510px;
+}
+
+.take-title1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #DC780B;
+    line-height: 24px;
+    letter-spacing: 20%;
+    vertical-align: middle;
+    text-transform: uppercase;
+
+}
+
+.take-title2 {
+    font-family: 'Philosopher', sans-serif;
+    font-weight: 700;
+    font-size: 31.25px;
+    margin-top: 20px;
+    line-height: 40.63px;
+    letter-spacing: 0%;
+
+}
+
+.take-text {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    opacity: 0.7;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #150C01;
+    margin-top: 20px;
+
+}
+
+.take-img {
+    margin-top: 20px;
+}
+
+/* ----------------------------------------------------------------------------Testimonial----------------- */
+
+.testimonial-box {
+    text-align: center;
+    margin-top: 160px;
+    
+
+}
+
+
+
+.testimonial-title1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #DC780B;
+    line-height: 24px;
+    letter-spacing: 20%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+
+}
+
+.testimonial-title2 {
+    font-family: 'Philosopher', sans-serif;
+    font-weight: 700;
+    font-size: 31.25px;
+    margin-top: 30px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+
+.testimonial-text1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #150C01;
+    opacity: 0.7;
+    margin-top: 30px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.testimonial-img {
+    border-radius: 50%;
+    margin-top: 30px;
+}
+
+.testimonial-text2 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 30px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.testimonial-title3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+
+}
+
+.testimonial-text3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    color: #150C01;
+    opacity: 0.7;
+    margin-top: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+
+}
+
+
+/* ---------------------------------------------------------contact----------------------------------- */
+
+.contact-container{
+    width: 100%;
+    height: 300px;
+    background: #faead8;
+    text-align: center;
+    margin-top: 100px;
+    padding-top: 10px;
+}
+
+.contact-title1{
+    font-family: 'Roboto',sans-serif;
+font-weight: 500;
+font-size: 16px;
+margin-bottom: 50px ;
+margin-top: 50px;
+line-height: 100%;
+letter-spacing: 20%;
+text-align: center;
+vertical-align: middle;
+text-transform: uppercase;
+color: #DC780B;
+
+}
+
+.contact-btn1{
+    width: 600px;
+    height: 40px;
+    background: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.contact-btn2{
+    background: #DC780B;
+    margin-top: 20px;
+    width: 60px;
+    height: 40px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.contact-span{
+    margin-top: 30px;
+    
+}
+
+.contact-title2{
+    font-family: 'Philosopher';
+font-weight: 700;
+font-size: 31.25px;
+line-height: 40.63px;
+letter-spacing: 0%;
+
+}
+
+/* ---------------------------------------------------------------footer----------------------------------------------------- */
+
+.footer-list{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+
+.footer-item{
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-title{
+    font-family: 'Philosopher';
+font-weight: 700;
+font-size: 18px;
+color: #FFFFFF;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.footer-container{
+    width: 100%;
+    height: 250px;
+    background: #150C01;
+    padding-top: 50px;
+    padding: 50px;
+}
+
+.footer-link{
+    font-family: 'Roboto';
+font-weight: 400;
+font-size: 14px;
+color: #868585;
+line-height: 30px;
+letter-spacing: 0%;
+
+}
+
+.fa-instagram{
+    color: blueviolet;
+}
+
+.fa-facebook{
+    color: blue;
+}
+
+.fa-twitter{
+    color: aqua;
+}
+
+.fa-youtube{
+    color: red;
+}
